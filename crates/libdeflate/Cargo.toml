@@ -10,7 +10,7 @@ publish = false
 crate-type = ["cdylib"]
 
 [dependencies]
-wasm-bindgen = "=0.2.130"
+wasm-bindgen = "=0.2.131"
 flate2 = "=1.1.11"
 
 [package.metadata.wasm-pack.profile.release]
